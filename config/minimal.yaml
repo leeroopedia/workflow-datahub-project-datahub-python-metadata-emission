@@ -1,0 +1,14 @@
+# Minimal configuration example - just one dataset with basic metadata.
+emitter_type: rest
+
+rest:
+  gms_server: "http://localhost:8080"
+
+datasets:
+  - platform: mysql
+    name: "mydb.orders"
+    description: "Customer orders table."
+    owners:
+      - alice
+    tags:
+      - Finance
